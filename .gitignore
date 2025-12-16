@@ -1,0 +1,13 @@
+# Python Virtual Environment
+/venv/
+
+# Python compiled files
+__pycache__/
+*.pyc
+
+# Hugging Face/AI Model Caches (Crucial for Stable Diffusion)
+.cache/
+
+# OS/Editor files
+.DS_Store
+Thumbs.db
